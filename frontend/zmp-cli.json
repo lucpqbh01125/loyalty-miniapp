@@ -1,0 +1,13 @@
+{
+  "cwd": ".",
+  "name": "PrimeraLoyalty",
+  "appId": "354838590194035512",
+  "framework": "vue",
+  "template": "single-view",
+  "cssPreProcessor": "css",
+  "includeTailwind": false,
+  "package": "zmp-ui",
+  "stateManagement": "none",
+  "newProject": false,
+  "templateType": "custom"
+}

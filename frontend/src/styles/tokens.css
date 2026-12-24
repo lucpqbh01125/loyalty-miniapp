@@ -1,0 +1,775 @@
+:root {
+  color-scheme: light;
+
+  /* ==========================================================================
+     Tier 1 — Base Palette Scales (Single Source of Truth for All Color Codes)
+     ========================================================================== */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Neutral Gray Scale (Foxgo Warm Neutral) */
+  --gray-50: #fafafa;
+  --gray-100: #f5f5f5;
+  --gray-150: #f2f2f5;
+  --gray-200: #e6e6e6;
+  --gray-250: #e2e2e6;
+  --gray-300: #cccccc;
+  --gray-400: #b3b3b3;
+  --gray-500: #8c8c8c;
+  --gray-600: #6e6e6e;
+  --gray-700: #5e5e5e;
+  --gray-800: #474747;
+  --gray-900: #333333;
+  --gray-1000: #262626;
+
+  /* Cool Neutral / Slate & Zinc Scale */
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+  --slate-950: #090d16;
+
+  --zinc-200: #e4e4e7;
+  --zinc-300: #d4d4d8;
+  --zinc-500: #71717a;
+  --zinc-600: #52525b;
+  --zinc-700: #3f3f46;
+  --zinc-800: #27272a;
+  --zinc-900: #18181b;
+
+  /* Primary Brand Scale — Authentic Foxgo Orange */
+  --primary-1000: #663c00;
+  --primary-900: #7a4800;
+  --primary-800: #a66200;
+  --primary-750: #c77200;
+  --primary-700: #d98000;
+  --primary-650: #fc8002;
+  --primary-600: #fa9300;
+  --primary-550: #edb55e;
+  --primary-500: #ffa82b;
+  --primary-400: #ffb955;
+  --primary-300: #ffcb80;
+  --primary-200: #ffdcaa;
+  --primary-100: #ffeed5;
+  --primary-50: #fff8ed;
+  --primary-25: #fffaf2;
+  --primary-border: var(--primary-200);
+  --primary-lip: var(--primary-700);
+
+  /* Foxgo Orange Aliases */
+  --fox-700: var(--primary-700);
+  --fox-600: var(--primary-600);
+  --fox-500: var(--primary-500);
+  --fox-200: var(--primary-200);
+  --fox-100: var(--primary-100);
+  --fox-50: var(--primary-50);
+  --fox-border: var(--primary-200);
+
+  /* Foxgo Hero Banner */
+  --hero-banner-bg: linear-gradient(90deg, #feedce 0%, #fdf4e2 100%);
+  --hero-banner-border: rgba(250, 147, 0, 0.22);
+  --hero-banner-subtitle: #c25e00;
+
+  /* Success Scale — Foxgo Mask Green */
+  --emerald-900: #4b7c0e;
+  --emerald-800: #065f46;
+  --emerald-700: #5ea010;
+  --emerald-650: #047857;
+  --emerald-600: #74c015;
+  --emerald-550: #059669;
+  --emerald-500: #89e219;
+  --emerald-450: #9ee04f;
+  --emerald-400: #b1ee64;
+  --emerald-300: #c4f28a;
+  --emerald-200: #d8f6b1;
+  --emerald-150: #a7f3d0;
+  --emerald-100: #e7fad1;
+  --emerald-75: #ecfdf5;
+  --emerald-50: #f2fce5;
+  --emerald-25: #f7feef;
+  --emerald-border: var(--emerald-300);
+
+  /* Warning / Gold Coin Scale */
+  --amber-900: #78350f;
+  --amber-850: #92400e;
+  --amber-800: #9a6b00;
+  --amber-750: #b45309;
+  --amber-725: #b38c00;
+  --amber-700: #d9aa00;
+  --amber-650: #d97706;
+  --amber-600: #d98000;
+  --amber-500: #ffc800;
+  --amber-400: #ffd12b;
+  --amber-300: #ffe380;
+  --amber-200: #fde68a;
+  --amber-150: #fef3c7;
+  --amber-100: #fff6d5;
+  --amber-75: #fffbeb;
+  --amber-50: #fffbed;
+  --amber-border: var(--amber-300);
+
+  --coin-500: var(--amber-400);
+  --coin-600: var(--primary-700);
+  --coin-700: var(--primary-800);
+  --coin-50: var(--primary-50);
+  --coin-border: var(--primary-200);
+
+  /* Danger Scale — Foxgo Cardinal Red */
+  --rose-900: #991b1b;
+  --rose-800: #b20000;
+  --rose-700: #d80000;
+  --rose-650: #dc2626;
+  --rose-600: #e01e1e;
+  --rose-500: #ff2525;
+  --rose-400: #ff6b6b;
+  --rose-350: #ff7b7b;
+  --rose-300: #ff8f8f;
+  --rose-250: #ff9494;
+  --rose-200: #ffa5a5;
+  --rose-150: #ffc0c0;
+  --rose-100: #ffd2d2;
+  --rose-75: #fee2e2;
+  --rose-50: #fff0f0;
+  --rose-border: var(--rose-200);
+
+  /* Info Scale — Foxgo Macaw Blue */
+  --sky-800: #066fa1;
+  --sky-700: #0887c3;
+  --sky-600: #099fe5;
+  --sky-500: #1cb0f6;
+  --sky-450: #4cc4fa;
+  --sky-400: #49c0f8;
+  --sky-350: #5ac8fa;
+  --sky-300: #77d0fa;
+  --sky-200: #a4dffb;
+  --sky-150: #bfe8fc;
+  --sky-100: #d2effd;
+  --sky-50: #eff8ff;
+  --sky-border: var(--sky-200);
+
+  /* Violet / Indigo / Cobalt Accents */
+  --violet-800: #3730a3;
+  --violet-600: #7c3aed;
+  --violet-500: #6366f1;
+  --violet-400: #a78bfa;
+  --violet-300: #c4b5fd;
+  --violet-200: #ddd6fe;
+  --violet-100: #e0e7ff;
+  --violet-75: #eef2ff;
+  --violet-50: #f5f3ff;
+  --violet-border: var(--violet-200);
+
+  /* Zalo Brand Accent Scale */
+  --zalo-700: #0052cc;
+  --zalo-600: #0056d6;
+  --zalo-500: #0068ff;
+  --zalo-450: #2563eb;
+  --zalo-200: #bfdbfe;
+  --zalo-100: #dbeafe;
+  --zalo-75: #eff6ff;
+  --zalo-50: #f0f7ff;
+  --zalo-glow: rgba(0, 104, 255, 0.35);
+  --zalo-glow-strong: rgba(0, 104, 255, 0.5);
+
+  /* Flag Icon Base Colors */
+  --flag-vn-red: #da251d;
+  --flag-vn-star: #ffdd00;
+  --flag-en-blue: #1d4ed8;
+  --flag-en-red: #dc2626;
+
+  /* ==========================================================================
+     Tier 2 — Semantic Surfaces, Borders, Text, Alpha & Component Tokens
+     ========================================================================== */
+  --bg-canvas: #f7f7f8;
+  --ws-content-bg: #f7f7f8;
+  --mobile-canvas: #f6f7f8;
+  --bg-surface: var(--color-white);
+  --bg-subtle: #f5f5f7;
+  --bg-muted: #ececef;
+  --border-subtle: #f0f0f2;
+  --border-color: var(--gray-200);
+  --border-strong: var(--zinc-300);
+  --table-head-bg: var(--gray-50);
+  --table-row-hover: #fffbf4;
+  --table-stripe-bg: #fcfcfd;
+  --scrollbar-thumb: var(--slate-300);
+  --scrollbar-thumb-hover: var(--slate-400);
+
+  /* Text Hierarchy */
+  --text-primary: var(--gray-1000);
+  --text-secondary: var(--gray-700);
+  --text-muted: var(--gray-500);
+  --text-disabled: #b0b0b0;
+  --text-on-brand: var(--color-white);
+
+  /* Stage Backdrop & Top System Strip */
+  --stage-bg: #f7f7f8;
+  --workspace-bar-bg: var(--zinc-900);
+  --sysbar-border: rgba(255, 255, 255, 0.06);
+  --sysbar-pill-bg: rgba(255, 255, 255, 0.06);
+  --sysbar-pill-hover: rgba(255, 255, 255, 0.14);
+  --sysbar-text: var(--zinc-200);
+  --sysbar-muted: var(--slate-400);
+
+  /* Sidebar */
+  --sidebar-bg: var(--color-white);
+  --sidebar-border: #f0f0f2;
+  --sidebar-text: var(--gray-700);
+  --sidebar-hover-bg: #f7f7f8;
+
+  /* Preserved Semantic Aliases */
+  --indigo-600: var(--primary-600);
+  --indigo-700: var(--primary-700);
+  --indigo-50: var(--primary-50);
+  --indigo-gradient: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+  --success: var(--emerald-600);
+  --warning: var(--amber-600);
+  --danger: var(--rose-600);
+
+  /* Glass & Alpha Overlays */
+  --glass-white-96: rgba(255, 255, 255, 0.96);
+  --glass-white-92: rgba(255, 255, 255, 0.92);
+  --glass-white-88: rgba(255, 255, 255, 0.88);
+  --glass-white-84: rgba(255, 255, 255, 0.84);
+  --glass-white-82: rgba(255, 255, 255, 0.82);
+  --alpha-white-6: rgba(255, 255, 255, 0.06);
+  --alpha-white-10: rgba(255, 255, 255, 0.1);
+  --alpha-white-14: rgba(255, 255, 255, 0.14);
+  --alpha-white-16: rgba(255, 255, 255, 0.16);
+  --alpha-white-18: rgba(255, 255, 255, 0.18);
+  --alpha-white-20: rgba(255, 255, 255, 0.2);
+  --alpha-white-22: rgba(255, 255, 255, 0.22);
+  --alpha-white-24: rgba(255, 255, 255, 0.24);
+  --alpha-white-28: rgba(255, 255, 255, 0.28);
+  --alpha-white-36: rgba(255, 255, 255, 0.36);
+
+  --alpha-black-6: rgba(0, 0, 0, 0.06);
+  --alpha-black-8: rgba(0, 0, 0, 0.08);
+  --alpha-black-35: rgba(0, 0, 0, 0.35);
+  --alpha-black-48: rgba(0, 0, 0, 0.48);
+
+  --alpha-ink-4: rgba(15, 23, 42, 0.045);
+  --alpha-ink-5: rgba(15, 23, 42, 0.05);
+  --alpha-ink-6: rgba(15, 23, 42, 0.06);
+  --alpha-ink-7: rgba(15, 23, 42, 0.07);
+  --alpha-ink-8: rgba(15, 23, 42, 0.08);
+  --alpha-ink-9: rgba(15, 23, 42, 0.09);
+  --alpha-ink-10: rgba(15, 23, 42, 0.1);
+  --alpha-ink-12: rgba(15, 23, 42, 0.12);
+  --alpha-ink-14: rgba(15, 23, 42, 0.14);
+  --alpha-ink-16: rgba(15, 23, 42, 0.16);
+  --alpha-ink-18: rgba(15, 23, 42, 0.18);
+  --alpha-ink-20: rgba(15, 23, 42, 0.2);
+  --alpha-ink-22: rgba(15, 23, 42, 0.22);
+  --alpha-ink-42: rgba(15, 23, 42, 0.42);
+  --alpha-ink-45: rgba(15, 23, 42, 0.45);
+  --alpha-ink-48: rgba(15, 23, 42, 0.48);
+  --alpha-ink-52: rgba(15, 23, 42, 0.52);
+  --overlay-backdrop: rgba(15, 23, 42, 0.5);
+  --overlay-sheet: rgba(15, 23, 42, 0.48);
+
+  /* Soft Glow Alphas */
+  --glow-primary-soft: rgba(250, 147, 0, 0.1);
+  --glow-primary: rgba(250, 147, 0, 0.18);
+  --glow-primary-mid: rgba(250, 147, 0, 0.25);
+  --glow-primary-strong: rgba(250, 147, 0, 0.28);
+  --glow-primary-intense: rgba(250, 147, 0, 0.35);
+  --glow-emerald: rgba(116, 192, 21, 0.14);
+  --glow-emerald-soft: rgba(5, 150, 105, 0.2);
+  --glow-amber: rgba(217, 170, 0, 0.14);
+  --glow-rose-soft: rgba(239, 68, 68, 0.12);
+  --glow-rose: rgba(224, 30, 30, 0.14);
+  --glow-sky: rgba(9, 159, 229, 0.14);
+  --glow-sky-mid: rgba(9, 159, 229, 0.22);
+  --glow-zalo-soft: rgba(37, 99, 235, 0.35);
+  --glow-dark: rgba(20, 20, 21, 0.14);
+  --glow-dark-strong: rgba(20, 20, 21, 0.16);
+
+  /* Titanium Mobile Frame Tokens */
+  --titanium-bezel-start: #2e3444;
+  --titanium-bezel-mid: #1b1f29;
+  --titanium-bezel-end: #101319;
+  --titanium-hw-btn: #32394a;
+  --titanium-island: #090d16;
+
+  /* Foxgo 3D Tactile Button Tokens (Auto-switches in html.dark!) */
+  --btn-primary-bg: var(--primary-600);
+  --btn-primary-border: var(--primary-500);
+  --btn-primary-text: var(--color-white);
+  --btn-primary-lip: var(--primary-700);
+  --btn-primary-hover-bg: var(--primary-500);
+  --btn-primary-hover-border: var(--primary-400);
+  --btn-primary-hover-lip: var(--primary-600);
+  --btn-primary-active-bg: var(--primary-500);
+  --btn-primary-active-border: var(--primary-600);
+
+  --btn-secondary-bg: var(--bg-surface);
+  --btn-secondary-border: var(--primary-200);
+  --btn-secondary-text: var(--primary-600);
+  --btn-secondary-lip: var(--primary-500);
+  --btn-secondary-hover-bg: var(--primary-50);
+  --btn-secondary-hover-border: var(--primary-300);
+  --btn-secondary-hover-lip: var(--primary-550);
+  --btn-secondary-active-bg: var(--primary-200);
+  --btn-secondary-active-border: var(--primary-400);
+  --btn-secondary-active-lip: var(--primary-650);
+
+  --btn-tertiary-bg: var(--bg-surface);
+  --btn-tertiary-border: var(--gray-150);
+  --btn-tertiary-text: var(--text-primary);
+  --btn-tertiary-lip: var(--gray-250);
+  --btn-tertiary-hover-bg: var(--gray-100);
+  --btn-tertiary-hover-border: var(--gray-200);
+  --btn-tertiary-hover-lip: var(--gray-300);
+  --btn-tertiary-active-bg: var(--amber-50);
+  --btn-tertiary-active-border: var(--gray-300);
+  --btn-tertiary-active-lip: var(--gray-400);
+
+  --btn-select-bg: var(--gray-50);
+  --btn-select-border: var(--gray-200);
+  --btn-select-text: var(--gray-800);
+  --btn-select-lip: var(--gray-200);
+  --btn-select-hover-bg: var(--gray-100);
+  --btn-select-hover-border: var(--primary-200);
+  --btn-select-hover-text: var(--gray-1000);
+  --btn-select-active-bg: var(--primary-50);
+  --btn-select-active-border: var(--primary-500);
+  --btn-select-active-text: var(--primary-600);
+  --btn-select-active-lip: var(--primary-500);
+
+  --btn-success-bg: var(--emerald-100);
+  --btn-success-border: var(--emerald-300);
+  --btn-success-text: var(--emerald-900);
+  --btn-success-lip: var(--emerald-500);
+  --btn-success-hover-bg: var(--emerald-200);
+  --btn-success-hover-border: var(--emerald-400);
+  --btn-success-hover-lip: var(--emerald-500);
+  --btn-success-active-bg: var(--emerald-300);
+  --btn-success-active-lip: var(--emerald-600);
+
+  --btn-danger-bg: var(--rose-100);
+  --btn-danger-border: var(--rose-200);
+  --btn-danger-text: var(--rose-800);
+  --btn-danger-lip: var(--rose-400);
+  --btn-danger-hover-bg: var(--rose-150);
+  --btn-danger-hover-border: var(--rose-300);
+  --btn-danger-hover-lip: var(--rose-700);
+  --btn-danger-active-bg: var(--rose-200);
+  --btn-danger-active-lip: var(--rose-600);
+
+  --btn-info-bg: var(--sky-100);
+  --btn-info-border: var(--sky-200);
+  --btn-info-text: var(--sky-800);
+  --btn-info-lip: var(--sky-400);
+  --btn-info-hover-bg: var(--sky-150);
+  --btn-info-hover-border: var(--sky-300);
+  --btn-info-hover-lip: var(--sky-500);
+  --btn-info-active-lip: var(--sky-600);
+
+  --btn-disabled-bg: var(--gray-200);
+  --btn-disabled-border: var(--gray-100);
+  --btn-disabled-text: var(--gray-500);
+  --btn-disabled-lip: var(--gray-300);
+
+  /* Foxgo Toast Semantic Tokens */
+  --toast-points-bg: var(--primary-50);
+  --toast-points-border: var(--primary-500);
+  --toast-points-lip: var(--primary-200);
+  --toast-points-shadow:
+    0 0.8571rem 2rem var(--glow-primary), 0 0.2143rem 0 0 var(--toast-points-lip);
+  --toast-success-bg: var(--emerald-25);
+  --toast-success-border: var(--emerald-300);
+  --toast-success-lip: var(--emerald-300);
+  --toast-success-shadow:
+    0 0.8571rem 1.8571rem var(--glow-emerald), 0 0.2143rem 0 0 var(--toast-success-lip);
+  --toast-warning-bg: var(--amber-50);
+  --toast-warning-border: var(--amber-300);
+  --toast-warning-lip: var(--amber-300);
+  --toast-warning-shadow:
+    0 0.8571rem 1.8571rem var(--glow-amber), 0 0.2143rem 0 0 var(--toast-warning-lip);
+  --toast-error-bg: var(--rose-50);
+  --toast-error-border: var(--rose-200);
+  --toast-error-lip: var(--rose-200);
+  --toast-error-shadow:
+    0 0.8571rem 1.8571rem var(--glow-rose), 0 0.2143rem 0 0 var(--toast-error-lip);
+  --toast-info-bg: var(--sky-50);
+  --toast-info-border: var(--sky-200);
+  --toast-info-lip: var(--sky-200);
+  --toast-info-shadow: 0 0.8571rem 1.8571rem var(--glow-sky), 0 0.2143rem 0 0 var(--toast-info-lip);
+
+  /* Dynamic White-label Tenant Tokens (used in /app Mini App) */
+  --brand-primary: #6f4e37;
+  --brand-gradient: linear-gradient(135deg, #5c3d2e 0%, #2c1a12 100%);
+  --brand-soft: #fdf8f5;
+  --brand-lip: rgba(15, 23, 42, 0.24);
+
+  /* Motion & Transition Durations */
+  --duration-fast: 140ms;
+  --duration-normal: 220ms;
+  --duration-spring: 320ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --spring-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Typography (Unified across Merchant Portal, Platform Admin, Mini POS & Customer Mini App) */
+  --font-sans: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-sans);
+
+  /* Typography Scale (root rem scale) */
+  --text-xs: 0.7857rem;
+  --text-sm: 0.8929rem;
+  --text-base: 0.9643rem;
+  --text-md: 1.0714rem;
+  --text-lg: 1.2143rem;
+  --text-xl: 1.4286rem;
+  --text-2xl: 2rem;
+  --text-hero: 2.4286rem;
+
+  /* Strict 5-Step Mobile Typography Scale */
+  --m-font-hero: 2rem;
+  --m-font-title: 1.1429rem;
+  --m-font-section: 1.0714rem;
+  --m-font-body: 1rem;
+  --m-font-meta: 0.8571rem;
+
+  /* Spacing Scale (0.2857rem base grid) */
+  --space-1: 0.2857rem;
+  --space-2: 0.5714rem;
+  --space-3: 0.8571rem;
+  --space-4: 1.1429rem;
+  --space-5: 1.4286rem;
+  --space-6: 1.7143rem;
+  --space-7: 2rem;
+  --space-8: 2.2857rem;
+
+  /* Foxgo Rounded Border Radii Scale */
+  --radius-sm: 0.5714rem;
+  --radius-md: 0.8571rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.1429rem;
+  --radius-2xl: 1.7143rem;
+  --radius-full: 999rem;
+
+  /* Preserved Radii Aliases */
+  --radius-card: var(--radius-xl);
+  --radius-control: var(--radius-md);
+  --radius-pill: var(--radius-full);
+  --radius-mobile-card: 1.4286rem;
+  --radius-hero: var(--radius-2xl);
+
+  /* Layout & Control Dimensions */
+  --sysbar-height: 3.1429rem;
+  --header-height: 4.1429rem;
+  --tags-height: 2.7143rem;
+  --sidebar-width: 17.7143rem;
+  --sidebar-collapsed-width: 4.8571rem;
+  --control-height: 2.8571rem;
+  --control-height-sm: 2.4286rem;
+  --control-height-lg: 3.2857rem;
+  --control-height-md: 3.1429rem;
+  --control-height-touch: 3.4286rem;
+  --m-btn-h: 3.1429rem;
+  --m-btn-sm-h: 2.4286rem;
+  --m-seg-h: 2.7143rem;
+  --m-card-border: rgba(15, 23, 42, 0.08);
+  --m-neu-inset: inset 0 0.0714rem 0 rgba(255, 255, 255, 0.9);
+  --m-card-shadow:
+    0 0.1429rem 0.4286rem rgba(15, 23, 42, 0.045),
+    0 0.2857rem 1rem rgba(15, 23, 42, 0.055);
+  --m-card-shadow-lift:
+    0 0.5714rem 1.4286rem -0.3571rem rgba(15, 23, 42, 0.11),
+    0 0.1429rem 0.2857rem rgba(15, 23, 42, 0.05);
+
+  /* 2026 Floating Liquid-Glass Dock & Wallet Pass Ambient Tokens */
+  --m-dock-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.8) 100%);
+  --m-dock-border: rgba(255, 255, 255, 0.94);
+  --m-dock-shadow:
+    inset 0 0.0714rem 0 #ffffff,
+    inset 0 -0.0714rem 0 rgba(15, 23, 42, 0.06),
+    0 0.8571rem 2.2857rem rgba(15, 23, 42, 0.14),
+    0 0.2143rem 0.6429rem rgba(15, 23, 42, 0.08);
+  --m-dock-fade: linear-gradient(180deg, transparent 0%, rgba(248, 250, 252, 0.82) 44%, var(--mobile-canvas) 88%);
+  --m-orb-gold: rgba(216, 189, 131, 0.24);
+  --m-orb-sky: rgba(56, 189, 248, 0.24);
+
+  /* Foxgo Tactile & Card Shadows */
+  --shadow-xs: 0 0.0714rem 0.1429rem rgba(20, 20, 21, 0.05);
+  --shadow-sm: 0 0.1429rem 0.4286rem rgba(20, 20, 21, 0.06);
+  --shadow-card:
+    0 0.1429rem 0.2143rem rgba(20, 20, 21, 0.04), 0 0.2857rem 0.8571rem rgba(20, 20, 21, 0.03);
+  --shadow-md:
+    0 0.2857rem 0.8571rem rgba(20, 20, 21, 0.08), 0 0.0714rem 0.2143rem rgba(20, 20, 21, 0.05);
+  --shadow-float:
+    0 0.8571rem 2rem rgba(20, 20, 21, 0.12), 0 0.1429rem 0.5714rem rgba(20, 20, 21, 0.06);
+  --shadow-modal: 0 1.7143rem 4.2857rem rgba(20, 20, 21, 0.2);
+  --shadow-tactile: 0 0.2857rem 0 0 var(--primary-700);
+  --shadow-focus-orange: 0 0 0 0.2143rem rgba(255, 168, 43, 0.24);
+  --shadow-focus-rose: 0 0 0 0.2143rem rgba(255, 37, 37, 0.14);
+  --shadow-hero:
+    0 1.2857rem 2.4286rem -0.8571rem rgba(15, 23, 42, 0.34),
+    inset 0 0.0714rem 0 rgba(255, 255, 255, 0.28);
+
+  /* Z-Index Scale */
+  --z-sticky: 40;
+  --z-dock: 45;
+  --z-dropdown: 160;
+  --z-sidebar: 200;
+  --z-sheet: 260;
+  --z-modal: 900;
+  --z-toast: 1000;
+
+  /* Seasonal Christmas (Noel 2026) Tokens */
+  --xmas-pine-900: #0b3b24;
+  --xmas-pine-700: #14532d;
+  --xmas-pine-600: #15803d;
+  --xmas-pine-200: #bbf7d0;
+  --xmas-pine-50: #f0fdf4;
+  --xmas-berry-700: #b91c1c;
+  --xmas-berry-600: #dc2626;
+  --xmas-berry-200: #fecaca;
+  --xmas-berry-50: #fef2f2;
+  --xmas-gold-500: #f59e0b;
+  --xmas-gold-300: #fcd34d;
+  --xmas-gold-100: #fef3c7;
+  --xmas-snow-flake: rgba(255, 255, 255, 0.86);
+  --xmas-snow-soft: rgba(226, 232, 240, 0.72);
+  --xmas-banner-gradient: linear-gradient(135deg, #117a4f 0%, #094f33 65%, #073b26 100%);
+  --xmas-pill-bg: linear-gradient(135deg, rgba(220, 38, 38, 0.12) 0%, rgba(21, 128, 61, 0.12) 100%);
+  --xmas-pill-border: rgba(220, 38, 38, 0.28);
+  --xmas-garland-stripe: repeating-linear-gradient(
+    90deg,
+    #dc2626 0,
+    #dc2626 0.65rem,
+    #15803d 0.65rem,
+    #15803d 1.3rem,
+    #f59e0b 1.3rem,
+    #f59e0b 1.6rem
+  );
+  --xmas-card-bg: linear-gradient(125deg, #fcfdf9 0%, #f1f8f3 58%, #e1f1e7 100%);
+  --xmas-card-border: rgba(20, 108, 67, 0.14);
+  --xmas-card-shadow: 0 0.5714rem 1.4286rem -0.3571rem rgba(11, 59, 36, 0.12),
+    0 0.1429rem 0.4286rem rgba(11, 59, 36, 0.06);
+  --xmas-ink-strong: #0a2e22;
+  --xmas-ink-muted: #4b655a;
+  --xmas-mint-surface: #e4f3ea;
+  --xmas-mint-pill: #dcf0e4;
+  --xmas-emerald-wave-1: #238f5e;
+  --xmas-emerald-wave-2: #12744a;
+  --xmas-emerald-wave-3: #094f33;
+  --xmas-emerald-deep: #0b3f29;
+  --xmas-gift-cream-1: #fffcf5;
+  --xmas-gift-cream-2: #f6ead8;
+  --xmas-gift-cream-3: #e8d5bb;
+  --xmas-ribbon-gold-1: #fde073;
+  --xmas-ribbon-gold-2: #f3b73f;
+  --xmas-ribbon-gold-3: #d28a18;
+  --xmas-sparkle: #fcd34d;
+  --xmas-cta-shadow: 0 0.2857rem 0.8571rem rgba(6, 46, 29, 0.24);
+
+  /* PrimeraLabs Loyalty Mobile Homepage Tokens */
+  --loyalty-red-primary: #b91f26;
+  --loyalty-red-soft: #fff1f1;
+  --loyalty-green-dark: #145a3a;
+  --loyalty-green-primary: #176b48;
+  --loyalty-green-deep: #263f35;
+  --loyalty-emerald-gradient: linear-gradient(135deg, #176b48 0%, #145a3a 56%, #263f35 100%);
+  --loyalty-gold-champagne: #d8bd83;
+  --loyalty-gold-champagne-soft: rgba(216, 189, 131, 0.16);
+  --loyalty-gold-champagne-border: rgba(216, 189, 131, 0.42);
+  --loyalty-text-primary: #343a40;
+  --loyalty-text-secondary: #9ca3af;
+  --loyalty-card-shadow:
+    0 0.2857rem 1rem -0.2143rem rgba(52, 58, 64, 0.06),
+    0 0.0714rem 0.2857rem rgba(52, 58, 64, 0.04);
+}
+
+/* ==========================================================================
+   Foxgo Dark Mode (html.dark)
+   ========================================================================== */
+html.dark {
+  color-scheme: dark;
+
+  --ws-content-bg: #12141a;
+  --bg-canvas: #12141a;
+  --stage-bg: #12141a;
+  --bg-surface: #1b1f29;
+  --bg-subtle: #242936;
+  --bg-muted: #2e3444;
+  --border-subtle: #262c3a;
+  --border-color: #32394a;
+  --border-strong: #454e63;
+  --table-head-bg: #171b24;
+  --table-row-hover: rgba(250, 147, 0, 0.08);
+  --table-stripe-bg: #181c25;
+  --scrollbar-thumb: #3a4358;
+  --scrollbar-thumb-hover: #525e78;
+
+  --sidebar-bg: #171b24;
+  --sidebar-border: #262c3a;
+  --sidebar-text: #a1a8b8;
+  --sidebar-hover-bg: #222735;
+
+  --text-primary: #f4f4f6;
+  --text-secondary: #c8cdd8;
+  --text-muted: #8f96a6;
+  --text-disabled: #646c7d;
+
+  --primary-50: rgba(250, 147, 0, 0.16);
+  --primary-100: rgba(250, 147, 0, 0.24);
+  --primary-200: rgba(255, 168, 43, 0.42);
+  --primary-border: rgba(255, 168, 43, 0.42);
+
+  --fox-50: rgba(250, 147, 0, 0.16);
+  --fox-100: rgba(250, 147, 0, 0.24);
+  --fox-200: rgba(255, 168, 43, 0.42);
+  --fox-border: rgba(255, 168, 43, 0.42);
+
+  /* Foxgo Hero Banner (Dark) */
+  --hero-banner-bg: linear-gradient(90deg, rgba(250, 147, 0, 0.2) 0%, rgba(255, 168, 43, 0.08) 100%);
+  --hero-banner-border: rgba(255, 168, 43, 0.32);
+  --hero-banner-subtitle: var(--primary-300);
+
+  --emerald-50: rgba(116, 192, 21, 0.16);
+  --emerald-100: rgba(116, 192, 21, 0.22);
+  --emerald-border: rgba(137, 226, 25, 0.36);
+
+  --amber-50: rgba(255, 200, 0, 0.16);
+  --amber-100: rgba(255, 200, 0, 0.22);
+  --amber-border: rgba(255, 209, 43, 0.36);
+
+  --rose-50: rgba(254, 0, 0, 0.16);
+  --rose-100: rgba(254, 0, 0, 0.22);
+  --rose-border: rgba(255, 100, 100, 0.36);
+
+  --sky-50: rgba(9, 159, 229, 0.16);
+  --sky-100: rgba(9, 159, 229, 0.22);
+  --sky-border: rgba(28, 176, 246, 0.36);
+
+  --violet-50: rgba(124, 58, 237, 0.18);
+  --violet-border: rgba(167, 139, 250, 0.36);
+
+  /* Dark Mode Tactile Button Tokens */
+  --btn-secondary-bg: #1b1f29;
+  --btn-secondary-border: rgba(255, 168, 43, 0.45);
+  --btn-secondary-text: #ffb955;
+  --btn-secondary-lip: var(--primary-700);
+  --btn-secondary-hover-bg: rgba(250, 147, 0, 0.16);
+  --btn-secondary-hover-border: var(--primary-500);
+  --btn-secondary-hover-lip: var(--primary-700);
+
+  --btn-tertiary-bg: #1b1f29;
+  --btn-tertiary-border: #2b3242;
+  --btn-tertiary-text: #f4f4f6;
+  --btn-tertiary-lip: #090d16;
+  --btn-tertiary-hover-bg: #242936;
+  --btn-tertiary-hover-border: #3a4358;
+  --btn-tertiary-hover-lip: #090d16;
+  --btn-tertiary-active-bg: #2e3444;
+  --btn-tertiary-active-border: #454e63;
+  --btn-tertiary-active-lip: #090d16;
+
+  --btn-select-bg: #1b1f29;
+  --btn-select-border: #32394a;
+  --btn-select-text: #c8cdd8;
+  --btn-select-lip: #090d16;
+  --btn-select-hover-bg: #242936;
+  --btn-select-hover-border: rgba(255, 168, 43, 0.5);
+  --btn-select-hover-text: #f4f4f6;
+  --btn-select-active-bg: rgba(250, 147, 0, 0.18);
+  --btn-select-active-border: var(--primary-500);
+  --btn-select-active-text: #ffb955;
+  --btn-select-active-lip: #b36900;
+
+  --btn-success-bg: rgba(116, 192, 21, 0.22);
+  --btn-success-border: rgba(137, 226, 25, 0.45);
+  --btn-success-text: #b1ee64;
+  --btn-success-lip: rgba(75, 124, 14, 0.65);
+
+  --btn-danger-bg: rgba(254, 0, 0, 0.2);
+  --btn-danger-border: rgba(255, 100, 100, 0.45);
+  --btn-danger-text: #ff9494;
+  --btn-danger-lip: rgba(178, 0, 0, 0.6);
+
+  --btn-info-bg: rgba(9, 159, 229, 0.2);
+  --btn-info-border: rgba(73, 192, 248, 0.45);
+  --btn-info-text: #77d0fa;
+  --btn-info-lip: rgba(6, 111, 161, 0.6);
+
+  --btn-disabled-bg: #242936;
+  --btn-disabled-border: #2e3444;
+  --btn-disabled-text: #646c7d;
+  --btn-disabled-lip: #12141a;
+
+  /* Dark Mode Toast Tokens */
+  --toast-points-bg: #231d14;
+  --toast-points-border: rgba(255, 168, 43, 0.55);
+  --toast-points-lip: rgba(250, 147, 0, 0.35);
+  --toast-points-shadow: 0 0.8571rem 2rem rgba(0, 0, 0, 0.48);
+  --toast-success-bg: #172315;
+  --toast-success-border: rgba(137, 226, 25, 0.45);
+  --toast-success-lip: rgba(116, 192, 21, 0.35);
+  --toast-success-shadow: 0 0.8571rem 2rem rgba(0, 0, 0, 0.48);
+  --toast-warning-bg: #242012;
+  --toast-warning-border: rgba(255, 209, 43, 0.45);
+  --toast-warning-lip: rgba(217, 170, 0, 0.35);
+  --toast-warning-shadow: 0 0.8571rem 2rem rgba(0, 0, 0, 0.48);
+  --toast-error-bg: #261618;
+  --toast-error-border: rgba(255, 100, 100, 0.48);
+  --toast-error-lip: rgba(224, 30, 30, 0.35);
+  --toast-error-shadow: 0 0.8571rem 2rem rgba(0, 0, 0, 0.48);
+  --toast-info-bg: #15212b;
+  --toast-info-border: rgba(73, 192, 248, 0.45);
+  --toast-info-lip: rgba(9, 159, 229, 0.35);
+  --toast-info-shadow: 0 0.8571rem 2rem rgba(0, 0, 0, 0.48);
+
+  --shadow-xs: 0 0.0714rem 0.1429rem rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 0.1429rem 0.5714rem rgba(0, 0, 0, 0.34);
+  --shadow-card: 0 0.1429rem 0.4286rem rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 0.4286rem 1.2857rem rgba(0, 0, 0, 0.38);
+  --shadow-float: 0 1rem 2.2857rem rgba(0, 0, 0, 0.48);
+  --shadow-modal: 0 1.7143rem 4.5714rem rgba(0, 0, 0, 0.58);
+}
+
+/* Isolate Customer Mini App & White-label Live Preview phone screen in Light Mode */
+html.dark .iphone-screen {
+  color-scheme: light;
+  --bg-canvas: #f8fafc;
+  --mobile-canvas: #f6f7f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-muted: #e2e8f0;
+  --border-subtle: #edf2f7;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-disabled: #94a3b8;
+  --primary-50: #fff8ed;
+  --primary-border: #ffdcaa;
+  --emerald-50: #f2fce5;
+  --emerald-border: #c4f28a;
+  --amber-50: #fffbed;
+  --amber-border: #ffe380;
+  --rose-50: #fff0f0;
+  --rose-border: #ffa5a5;
+  --sky-50: #eff8ff;
+  --sky-border: #a4dffb;
+  --shadow-xs: 0 0.0714rem 0.1429rem rgba(15, 23, 42, 0.04);
+  --shadow-card:
+    0 0.2857rem 0.8571rem -0.1429rem rgba(15, 23, 42, 0.06),
+    0 0.0714rem 0.1429rem rgba(15, 23, 42, 0.04);
+  --m-card-border: rgba(15, 23, 42, 0.075);
+  --m-card-shadow:
+    0 0.2857rem 0.8571rem -0.2143rem rgba(15, 23, 42, 0.065),
+    0 0.0714rem 0.1429rem rgba(15, 23, 42, 0.035);
+  --m-card-shadow-lift:
+    0 0.5714rem 1.4286rem -0.3571rem rgba(15, 23, 42, 0.11),
+    0 0.1429rem 0.2857rem rgba(15, 23, 42, 0.05);
+}

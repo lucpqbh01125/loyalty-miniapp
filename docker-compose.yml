@@ -1,0 +1,83 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: miniapp_loyalty_pg
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: primera
+      POSTGRES_PASSWORD: primera_secret
+      POSTGRES_DB: primera_loyalty
+    volumes:
+      - miniapp_pgdata:/var/lib/postgresql/data
+      - ./backend/init-schema.sql:/docker-entrypoint-initdb.d/01-init-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U primera -d primera_loyalty"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: miniapp_loyalty_be
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    env_file:
+      - ./backend/.env
+    environment:
+      APP_HOST: 0.0.0.0
+      APP_PORT: 8080
+      DATABASE_URL: postgres://primera:primera_secret@postgres:5432/primera_loyalty
+      JWT_SECRET: ${JWT_SECRET:-primera_loyalty_local_dev_jwt_secret_key_2026}
+      JWT_EXPIRES_HOURS: ${JWT_EXPIRES_HOURS:-24}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:5173}
+      CARGO_TERM_COLOR: always
+    volumes:
+      - ./backend:/app
+      - miniapp_cargo_registry:/usr/local/cargo/registry
+      - miniapp_cargo_git:/usr/local/cargo/git
+      - miniapp_cargo_target:/app/target
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/8080'"]
+      interval: 5s
+      timeout: 3s
+      retries: 60
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: miniapp_loyalty_fe
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    container_name: miniapp_loyalty_tunnel
+    restart: unless-stopped
+    depends_on:
+      - frontend
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+
+volumes:
+  miniapp_pgdata:
+  miniapp_cargo_registry:
+  miniapp_cargo_git:
+  miniapp_cargo_target:

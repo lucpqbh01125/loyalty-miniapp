@@ -1,0 +1,36 @@
+{
+  "name": "primera-loyalty-fe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:zalo": "vite build --mode zalo",
+    "deploy:zalo": "pnpm run build:zalo && node ./node_modules/zmp-cli/index.js deploy --existing --passive --testing --outputDir www -m \"Primera Loyalty HTTPS\"",
+    "preview": "vite preview",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm run lint && pnpm run test && pnpm run build"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.475.0",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "zmp-sdk": "^2.55.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "vite": "^6.0.7",
+    "vitest": "^5.1.2",
+    "zmp-cli": "^4.0.7"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Primera Loyalty",
+    "headerColor": "#0F172A",
+    "textColor": "white",
+    "statusBar": "transparent",
+    "actionBarHidden": true,
+    "hideAndroidBottomNavigationBar": false,
+    "hideIOSSafeAreaBottom": false
+  },
+  "listCSS": [
+    "assets/index.DM-oXEyF.css"
+  ],
+  "listSyncJS": [
+    "assets/index.ChNOJ4E8.module.js"
+  ],
+  "listAsyncJS": []
+}

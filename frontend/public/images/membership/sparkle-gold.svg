@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <linearGradient id="sparkleGold" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2" />
+      <stop offset="42%" stop-color="#F5C451" />
+      <stop offset="78%" stop-color="#D49A2A" />
+      <stop offset="100%" stop-color="#9A6B00" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M12 1.5L14.4 9.6L22.5 12L14.4 14.4L12 22.5L9.6 14.4L1.5 12L9.6 9.6L12 1.5Z"
+    fill="url(#sparkleGold)"
+  />
+</svg>

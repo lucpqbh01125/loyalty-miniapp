@@ -1,0 +1,11 @@
+pub const POINTS_EARNED: &str = "points.earned";
+pub const REDEMPTION_RESERVED: &str = "redemption.reserved";
+pub const REDEMPTION_CONFIRMED: &str = "redemption.confirmed";
+pub const REDEMPTION_RELEASED: &str = "redemption.released";
+pub const BILL_REFUNDED: &str = "bill.refunded";
+pub const WHITELABEL_UPDATED: &str = "whitelabel.updated";
+pub const INVENTORY_UPDATED: &str = "inventory.updated";
+pub const SHIFT_UPDATED: &str = "shift.updated";
+pub const PLATFORM_UPDATED: &str = "platform.updated";
+pub const WORKFLOW_EXECUTED: &str = "workflow.executed";
+pub const DEMO_RESET: &str = "demo.reset";

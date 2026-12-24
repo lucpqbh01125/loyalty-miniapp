@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 200" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A0FFDA" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#D5FFEC" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#A0FFDA" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <g stroke="url(#waveGrad)" fill="none">
+    <path d="M-10,136 C65,78 145,152 225,78 C265,42 300,18 340,6" stroke-width="0.35" opacity="0.26" />
+    <path d="M-10,138 C66,81 146,151 226,77 C266,42 301,19 340,8" stroke-width="0.38" opacity="0.29" />
+    <path d="M-10,140 C67,84 147,150 227,76 C267,42 302,20 340,10" stroke-width="0.40" opacity="0.32" />
+    <path d="M-10,142 C68,87 148,149 228,75 C268,42 303,21 340,12" stroke-width="0.42" opacity="0.35" />
+    <path d="M-10,144 C69,90 149,148 229,74 C269,42 304,22 340,14" stroke-width="0.45" opacity="0.38" />
+    <path d="M-10,146 C70,93 150,147 230,73 C270,42 305,23 340,16" stroke-width="0.48" opacity="0.42" />
+    <path d="M-10,148 C71,96 151,146 231,72 C271,42 306,24 340,18" stroke-width="0.50" opacity="0.46" />
+    <path d="M-10,150 C72,99 152,145 232,71 C272,42 307,25 340,20" stroke-width="0.52" opacity="0.50" />
+    <path d="M-10,152 C73,102 153,144 233,70 C273,42 308,26 340,22" stroke-width="0.55" opacity="0.54" />
+    <path d="M-10,154 C74,105 154,143 234,69 C274,42 309,27 340,24" stroke-width="0.58" opacity="0.58" />
+    <path d="M-10,156 C75,108 155,142 235,68 C275,42 310,28 340,26" stroke-width="0.60" opacity="0.62" />
+    <path d="M-10,158 C76,111 156,141 236,67 C276,42 311,29 340,28" stroke-width="0.58" opacity="0.64" />
+    <path d="M-10,160 C77,114 157,140 237,66 C277,42 312,30 340,30" stroke-width="0.55" opacity="0.60" />
+    <path d="M-10,162 C78,117 158,139 238,65 C278,42 313,31 340,32" stroke-width="0.52" opacity="0.56" />
+    <path d="M-10,164 C79,120 159,138 239,64 C279,42 314,32 340,34" stroke-width="0.50" opacity="0.52" />
+    <path d="M-10,166 C80,123 160,137 240,63 C280,42 315,33 340,36" stroke-width="0.48" opacity="0.48" />
+    <path d="M-10,168 C81,126 161,136 241,62 C281,42 316,34 340,38" stroke-width="0.45" opacity="0.44" />
+    <path d="M-10,170 C82,129 162,135 242,61 C282,42 317,35 340,40" stroke-width="0.42" opacity="0.40" />
+    <path d="M-10,172 C83,132 163,134 243,60 C283,42 318,36 340,42" stroke-width="0.40" opacity="0.36" />
+    <path d="M-10,174 C84,135 164,133 244,59 C284,42 319,37 340,44" stroke-width="0.38" opacity="0.32" />
+    <path d="M-10,176 C85,138 165,132 245,58 C285,42 320,38 340,46" stroke-width="0.36" opacity="0.29" />
+    <path d="M-10,178 C86,141 166,131 246,57 C286,42 321,39 340,48" stroke-width="0.34" opacity="0.26" />
+    <path d="M-10,124 C58,64 140,158 220,86 C262,50 296,24 340,10" stroke-width="0.35" opacity="0.28" />
+    <path d="M-10,126 C60,68 142,156 222,84 C263,49 297,25 340,12" stroke-width="0.38" opacity="0.33" />
+    <path d="M-10,128 C62,72 144,154 224,82 C264,48 298,26 340,14" stroke-width="0.42" opacity="0.38" />
+    <path d="M-10,130 C64,76 146,152 226,80 C265,47 299,27 340,16" stroke-width="0.45" opacity="0.44" />
+    <path d="M-10,132 C66,80 148,150 228,78 C266,46 300,28 340,18" stroke-width="0.48" opacity="0.50" />
+    <path d="M-10,134 C68,84 150,148 230,76 C267,45 301,29 340,20" stroke-width="0.52" opacity="0.55" />
+    <path d="M-10,180 C88,144 168,128 248,54 C288,40 322,40 340,50" stroke-width="0.35" opacity="0.28" />
+    <path d="M-10,182 C90,147 170,125 250,51 C290,38 324,42 340,53" stroke-width="0.38" opacity="0.32" />
+    <path d="M-10,184 C92,150 172,122 252,48 C292,36 326,44 340,56" stroke-width="0.40" opacity="0.36" />
+    <path d="M-10,186 C94,153 174,119 254,45 C294,34 328,46 340,59" stroke-width="0.42" opacity="0.40" />
+    <path d="M-10,188 C96,156 176,116 256,42 C296,32 330,48 340,62" stroke-width="0.45" opacity="0.44" />
+    <path d="M-10,190 C98,159 178,113 258,39 C298,30 332,50 340,65" stroke-width="0.42" opacity="0.38" />
+    <path d="M-10,192 C100,162 180,110 260,36 C300,28 334,52 340,68" stroke-width="0.38" opacity="0.32" />
+    <path d="M-10,194 C102,165 182,107 262,33 C302,26 336,54 340,71" stroke-width="0.35" opacity="0.26" />
+    <path d="M-10,118 C52,58 134,162 214,90 C258,54 294,28 340,14" stroke-width="0.32" opacity="0.25" />
+    <path d="M-10,120 C54,60 136,160 216,88 C260,52 295,27 340,16" stroke-width="0.35" opacity="0.29" />
+    <path d="M-10,122 C56,62 138,158 218,86 C262,50 296,26 340,18" stroke-width="0.38" opacity="0.33" />
+    <path d="M-10,196 C104,168 184,104 264,30 C304,24 338,56 340,74" stroke-width="0.34" opacity="0.25" />
+    <path d="M-10,198 C106,171 186,101 266,27 C306,22 339,58 340,77" stroke-width="0.32" opacity="0.25" />
+  </g>
+</svg>
